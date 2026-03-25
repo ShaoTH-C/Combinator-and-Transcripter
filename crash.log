@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "main.py", line 8, in main
+    from src.app import create_app
+  File "E:\Python Projects\Combinator and Transcripter\src\app.py", line 1, in <module>
+    import customtkinter as ctk
+ModuleNotFoundError: No module named 'customtkinter'
